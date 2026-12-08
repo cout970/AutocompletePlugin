@@ -1,4 +1,4 @@
-package org.jetbrains.plugins.template
+package com.github.cout970.autocompleteplugin
 
 import com.intellij.DynamicBundle
 import org.jetbrains.annotations.NonNls
